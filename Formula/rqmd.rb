@@ -11,25 +11,25 @@
 #   brew tap tylern91/rqmd
 #   brew install rqmd
 class Rqmd < Formula
-  desc "Hybrid local document search in a single static binary"
+  desc "Hybrid local document search in a single binary"
   homepage "https://github.com/tylern91/rqmd"
   license "MIT"
 
   on_macos do
     on_arm do
       # aarch64-apple-darwin (macOS, Apple Silicon)
-      url "https://github.com/tylern91/rqmd/releases/download/v0.34.0/rqmd-v0.34.0-aarch64-apple-darwin.tar.gz"
-      sha256 "cbd868cdf2a59e3573e337b773e68a175af65d20f360bfc966e336e086ead582"
-      version "0.34.0"
+      url "https://github.com/tylern91/rqmd/releases/download/v0.35.0/rqmd-v0.35.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b30ebb9cdf8e8b5b76ac7b1591015c76ca6900863d5852f207957b68cdc52860"
+      version "0.35.0"
     end
   end
 
   on_linux do
     on_intel do
       # x86_64-unknown-linux-gnu (Linux, Intel/AMD 64-bit)
-      url "https://github.com/tylern91/rqmd/releases/download/v0.34.0/rqmd-v0.34.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7f13bb40d3ffbdeb1d2b7c64ccf28f95b4fc2a9b99a71fe79ffadd0f7ad44aca"
-      version "0.34.0"
+      url "https://github.com/tylern91/rqmd/releases/download/v0.35.0/rqmd-v0.35.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "985d5514faa7183da015ca747ff305a27070639b47d6741ec90e6f6a995ca391"
+      version "0.35.0"
     end
   end
 
