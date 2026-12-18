@@ -18,18 +18,18 @@ class Rqmd < Formula
   on_macos do
     on_arm do
       # aarch64-apple-darwin (macOS, Apple Silicon)
-      url "https://github.com/tylern91/rqmd/releases/download/v0.35.0/rqmd-v0.35.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b30ebb9cdf8e8b5b76ac7b1591015c76ca6900863d5852f207957b68cdc52860"
-      version "0.35.0"
+      url "https://github.com/tylern91/rqmd/releases/download/v0.36.0/rqmd-v0.36.0-aarch64-apple-darwin.tar.gz"
+      sha256 "57d7517c80fa79171d9e8a5b66a739c80fa788bc2c424d10dda73b5d1f6c09e3"
+      version "0.36.0"
     end
   end
 
   on_linux do
     on_intel do
       # x86_64-unknown-linux-gnu (Linux, Intel/AMD 64-bit)
-      url "https://github.com/tylern91/rqmd/releases/download/v0.35.0/rqmd-v0.35.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "985d5514faa7183da015ca747ff305a27070639b47d6741ec90e6f6a995ca391"
-      version "0.35.0"
+      url "https://github.com/tylern91/rqmd/releases/download/v0.36.0/rqmd-v0.36.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a7d6b32d062af3b2261092dbc67235acfc4309d1229839277ec7e4646542404d"
+      version "0.36.0"
     end
   end
 
